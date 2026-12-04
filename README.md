@@ -84,4 +84,10 @@ cd Texas-Holdem-Poker-Game-Source-Code
 
 扑克软件在不同地区可能受到游戏、竞赛、支付、年龄和数据保护法规约束。部署或商业使用前应核对许可证、第三方资产授权、随机数与牌局日志、隐私安全及当地法律。严禁用于违法活动。开源范围以 [LICENSE](LICENSE) 为准。
 
-联系：Telegram `@xuzongbin001` · Email `masterai918@gmail.com` · [GitHub Issues](https://github.com/masterai-top/Texas-Holdem-Poker-Game-Source-Code/issues)
+## 联系：
+
+Telegram `@xuzongbin001` 
+
+Email `masterai918@gmail.com` 
+
+· [GitHub Issues](https://github.com/masterai-top/Texas-Holdem-Poker-Game-Source-Code/issues)
